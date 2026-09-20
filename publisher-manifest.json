@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2a252a0207ccfa569e629fa6",
+  "owner": "jjjpkymfbak",
+  "repo": "page-23e9cf3012c05f5be77a5454",
+  "title": "Precision",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "23e9cf3012c05f5be77a5454",
+      "a": "Precision",
+      "b": "2027官方最新地址导航",
+      "entity": "Precision",
+      "brand": "Precision",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bc2cd1be9ae90c7fd2bacf4251bebdb6eb7910e45f6526a735a7b0418969eedf",
+      "content": {
+        "primary_entity": "Precision",
+        "keyword1": "Precision",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "选择适合设备的客户端",
+          "AI_CLOSING_TEXT": "从基础版到团队版，按流量和设备数选择，立即配置 Precision 订阅。",
+          "AI_CLOSING_TITLE": "选好套餐，开始连接",
+          "AI_DESCRIPTION": "，围绕基础版、旗舰版与团队版提供清晰的流量、设备数和线路差异，方便按使用场景选择。旗舰版含 IPLC 专线与原生流媒体解锁，团队版支持二十台设备和定制路由，适合多设备与小型团队。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和线路能力三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，适合轻量浏览与基础流媒体，支持 3 台设备在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，支持 5 台设备，含 IPLC 专线优化游戏与原生流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按线路需求选",
+          "AI_GUIDE_INTRO": "先确定套餐，再查看设备适配，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "Precision 提供基础版、旗舰版和团队版三档订阅，覆盖日常浏览、流媒体解锁与团队多设备使用。按每月流量和同时在线设备数选择，配合对应客户端导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "按流量与设备选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐，按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_PLANS_INTRO": "对比基础版每月 100GB、旗舰版每月 300GB 与团队版每月 1000GB 的流量和设备差异。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备类型与客户端要求，确认当前系统可以安装对应软件。",
+          "AI_STEP_TEXT_3": "打开对应客户端，依照其配置文档导入订阅链接，完成线路与节点选择。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置",
+          "AI_VISUAL_TITLE": "Precision 订阅方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Precision 套餐之间主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "主要看三处：月流量从 100GB 到 1000GB，并发设备从 3 台到 20 台，节点类型从普通线路到 IPLC 专线与 VIP 高带宽节点。",
+          "AI_FAQ_QUESTION_2": "年付能省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于十个月月付价格，比逐月订阅更划算。",
+          "AI_FAQ_QUESTION_3": "订阅链接可以换设备用吗？",
+          "AI_FAQ_ANSWER_3": "每档套餐有并发设备上限，超出后可能需要升级版本。更换设备时建议先在旧设备断开，再在新设备导入订阅。",
+          "AI_FAQ_QUESTION_4": "客户端应该选哪一个？",
+          "AI_FAQ_ANSWER_4": "根据手机、电脑或路由器等终端类型，选择对应系统的客户端，并参考其文档导入订阅链接。",
+          "AI_FAQ_QUESTION_5": "升级套餐需要重新配置吗？",
+          "AI_FAQ_ANSWER_5": "通常更新订阅链接或重新导入即可，账户套餐等级变更后节点权限也会相应调整，具体可查看客户端内的订阅更新选项。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "902cwq.cn",
+    "host": "902cwq.cn"
+  },
+  "file_hashes": {
+    "index.html": "4680a57e00e899ed022a09f103e39e4d4f14369ae2e181796a0a26cdacdd5062",
+    "sitemap.xml": "f55ac1b5acac90dbc7c61c7496d52eb4e320f957678a06a93213b2c3c31349ec",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3a12ecf3770d6fe41b65eaf68ebd35c51b82aff649d335e2a4d6ce3e9761f733",
+    "robots.txt": "eedb6ca9314e48a66c28df9f2334d95e846ba9c621afe90cc27138202417faf5",
+    "9bb6238fc683720a1793982a18f18397.txt": "bb750572180084a7977ab575bd33b236b5cfc14fc66a5e7fa41c608ff37dab0e"
+  },
+  "revision": "b751ee2e4d44797c9ccb50f5f0ba812b0684a717c8544c1c04b98f3bd7b3348f"
+}
